@@ -1,33 +1,26 @@
-# ScholarSave — GEMASTIK XVIII (ICT Business Development)
+# ScholarSave: Being Student is Privilege!
+**GEMASTIK XVIII (ICT Business Development)**
 
-`ScholarSave` is a digital ecosystem concept designed for **GEMASTIK XVIII**, built to bridge the financial gap between students' tight budgets and local MSMEs' (UMKM) customer acquisition needs under the banner **"Being Student is Privilege!"**.
+<small>ScholarSave is a conceptual digital platform—**currently a UI/UX design prototype that connecting students with local MSMEs. It provides exclusive discounts for verified students while helping MSMEs increase sales volume with a highly targeted market.</small>
 
-> ⚠️ **Project Status:** This repository contains the **official conceptual framework, business development strategy, and high-fidelity UI/UX prototype** developed exclusively as a competition entry. It contains no functional software codebase.
+## 📸 Main Dashboard
+![ScholarSave Main Dashboard](Dashboard.png)
 
----
+## 🎯 Core Value
+* **For Students:** Save money through exclusive discounts validated by a Student ID Card.
+* **For MSMEs:** Increase visibility and drive high-volume traffic without damaging premium brand positioning.
 
-## 📌 Core Problem & Solution
-* **The Problem:** Students face severe budget constraints while local MSMEs struggle to reach them effectively without cheapening their brand identity as "discount storefronts". Fragmented promotion channels further isolate potential student consumers.
-* **The Solution:** ScholarSave centralizes exclusive, verified student discounts via student ID verification. This maximizes student purchasing power while driving targeted, high-volume loyalty traffic to local merchants.
+## 🔗 Prototype & Design
+**[View Full Design](https://www.figma.com/design/vEkqSs9zj89SsWBBk9yVnC/ScholarSave?node-id=0-1&t=uAcIcUwVL2nryHcC-1)**  
+You can explore the MVP interface, which includes smart promo categories (Food, Entertainment, Travel, Education) and a dedicated Merchant Dashboard layout.
 
-## ✨ Key Pillars & Value Proposition
-* **Student Privilege:** Empowers students with smart cost-saving and financial management tools.
-* **MSME Visibility:** Drives predictable sales volumes and high targeted traction while preserving premium brand positioning.
-* **Regional Synergy:** Validated through a targeted pilot model in the Toba Region to prove the local digital economy concept.
-
-## 📌 Competition Artifacts & Deliverables
-* **[🔗 High-Fidelity UI/UX Figma Design](https://www.figma.com/design/vEkqSs9zj89SsWBBk9yVnC/ScholarSave?node-id=0-1&t=uAcIcUwVL2nryHcC-1)** — Inspect the MVP interface featuring categorized smart promo feeds (Food, Entertainment, Travel, Edu) and the dedicated Merchant Dashboard layout.
-
-## 🛠️ Planned Technical Architecture (Future Roadmap)
-Should the concept transition into active software development post-competition, the architecture is specified as follows:
-* **Frontend:** Mobile-first responsive web application built on **React (Vite)**.
-* **Backend & Analytics:** High-performance RESTful APIs powered by **FastAPI**.
-* **Database:** Secure relational storage using **PostgreSQL** for user credentials and real-time merchant inventories.
+## 🛠️ Planned Tech Stack
+Planned technical architecture if the concept transitions into software development:
+* **Frontend:** React (Vite)
+* **Backend:** FastAPI
+* **Database:** PostgreSQL
 
 ## 👥 Team SI-Preneurs (Institut Teknologi Del)
-* **Maxwell Avinda Rumahorbo** — Chief Executive Officer (CEO) / Strategic Business Lead
-* **Joice Napitupulu** — Chief Product Officer (CPO) / UI/UX Design Lead
-* **Rony Pangaribuan** — Chief Marketing Officer (CMO) / Brand Communication Lead
-
----
-*Official Concept & Design Entry for GEMASTIK XVIII — 2025/2026.*
+* **Maxwell Avinda Rumahorbo** — Chief Executive Officer (CEO)
+* **Joice Napitupulu** — Chief Product Officer (CPO)
+* **Rony Pangaribuan** — Chief Marketing Officer (CMO)
